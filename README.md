@@ -68,7 +68,7 @@ WANDER ──(near pipe)──► ORBIT ──(orbits done)──► DONE ──
 - Python 3.x (bundled with Webots)
 - e-puck robot model with:
   - GPS device (`gps`)
-  - Proximity sensors (`ps0` – `ps7`)
+  - Proximity sensors
   - Differential drive motors (`left wheel motor`, `right wheel motor`)
 
 ---
