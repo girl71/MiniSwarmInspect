@@ -7,7 +7,7 @@ A Python controller for **Webots** simulation that drives multiple **e-puck** ro
 ## 📋 Features
 
 ### 🚧 Obstacle Avoidance
-- Uses the e-puck's 8 built-in infrared proximity sensors (`ps0`–`ps7`)
+- Uses the e-puck's 8 built-in infrared proximity sensors
 - Detects walls and box obstacles in real time
 - Steers away based on which side the obstacle is detected (front, left, or right)
 
@@ -24,7 +24,7 @@ A Python controller for **Webots** simulation that drives multiple **e-puck** ro
 - Resets the orbit counter once the robot is far enough from the pipe, allowing re-inspection on the next visit
 
 ### 🌍 Multi-Robot Support
-- A single controller file works for all robots in the scene (`e-puck`, `e-puck(1)`, ..., `e-puck(4)`)
+- A single controller file works for all robots in the scene
 - Each robot runs the controller independently with no inter-robot communication needed
 
 ### 🧭 Heading Estimation (No Compass Required)
@@ -42,7 +42,7 @@ All key parameters are at the top of the file for easy tuning:
 | `BASE_SPEED` | `5.5` | Normal movement speed (max 6.28 rad/s) |
 | `TARGET_X` | `0.37` | X position of the pipe in the world |
 | `TARGET_Y` | `0.0` | Y position of the pipe in the world |
-| `ORBIT_RADIUS` | `0.23` | How far from the pipe center to orbit (meters) |
+| `ORBIT_RADIUS` | `0.15` | How far from the pipe center to orbit (meters) |
 | `OBSTACLE_THRESH` | `100` | Sensor threshold for obstacle detection |
 | `MAX_ORBITS` | `2` | Number of full circles before leaving the pipe |
 
