@@ -1,0 +1,162 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidPipe.proto"
+
+WorldInfo {
+  info [
+    "The model of the E-puck robot"
+  ]
+  title "E-puck simulation"
+}
+Viewpoint {
+  orientation 0.6050898835167059 -0.30740751198445965 -0.7344159954966012 3.8558130226158505
+  position 1.8531126492623713 -1.293482660105508 7.28769307491209
+  follow "e-puck"
+}
+SolidPipe {
+  translation 0.37 0 0
+  height 0.2
+  radius 0.1
+  thickness 0.05
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0.44 0 0
+  floorSize 2 2
+}
+WoodenBox {
+  translation 0.883174 -0.5 0.05
+  rotation 0 0 1 0.5
+  size 0.1 0.1 0.1
+}
+E-puck {
+  hidden position_0_0 3605.3346310632996
+  hidden position_0_1 4046.2629776477565
+  hidden linearVelocity_0 0.05257506440703931 0.09657498695451677 -1.0414448946576867e-06
+  hidden angularVelocity_0 0.0020576247985339934 -0.0017712104549054985 0.08236476832417512
+  hidden rotation_1 0 -1 0 1.2137352577829985
+  hidden linearVelocity_1 0.05150669889873482 0.09461157667065385 -3.259336904460168e-07
+  hidden angularVelocity_1 -4.721453032101931 2.570381325298639 0.08248951362362421
+  hidden rotation_2 0 -1 0 0.10836017589714926
+  hidden linearVelocity_2 0.053625718633210494 0.09851969689378323 3.464722788869192e-07
+  hidden angularVelocity_2 -4.935190279080877 2.686284310132647 0.08271449687567681
+  translation 0.8484801983300665 0.48306834523376363 -6.418557480762296e-05
+  rotation -0.0005072487198336488 0.0009476428053024002 0.999999422335758 1.075436971458768
+  name "e-puck(4)"
+  controller "swarm_controller"
+  turretSlot [
+    GPS {
+    }
+  ]
+}
+E-puck {
+  hidden position_0_0 3673.3802916847885
+  hidden position_0_1 4274.129804032776
+  hidden linearVelocity_0 -0.10980857149327986 -0.006191458651319846 -5.375671637424702e-06
+  hidden angularVelocity_0 0.0019464974574350744 0.0021134795306742378 -0.09357440412675824
+  hidden rotation_1 0 1 0 4.000072291910015
+  hidden linearVelocity_1 -0.11202430967159223 -0.006316119826362364 -2.895877820527385e-07
+  hidden angularVelocity_1 0.3164905986441502 -5.6116883133045405 -0.09599836380418714
+  hidden rotation_2 0 1 0 1.5637951506568055
+  hidden linearVelocity_2 -0.10755320047220461 -0.006084765697258725 5.547557813653065e-07
+  hidden angularVelocity_2 0.3035328503013796 -5.366834306855946 -0.09505972076639677
+  translation -0.292604083731596 0.90621942977656 -6.514545920586687e-05
+  rotation 0.00040808145083788994 3.0215563927609224e-05 -0.9999999162782711 3.086721985681383
+  name "e-puck(2)"
+  controller "swarm_controller"
+  turretSlot [
+    GPS {
+    }
+  ]
+}
+WoodenBox {
+  translation 0.35 0.75 0.05
+  rotation 0 0 1 4.96782
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.125471 -0.5 0.05
+  rotation 0 0 1 5.36782
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation -0.36 0.1 0.05
+  rotation 0 0 1 5.36782
+  name "wooden box(3)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 1 0.65 0.05
+  rotation 0 0 1 5.36782
+  name "wooden box(4)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  hidden position_0_0 5197.774134605509
+  hidden position_0_1 5578.503607301391
+  hidden linearVelocity_0 -0.027013344816447928 -0.05357163769571915 -1.6773199022564906e-08
+  hidden angularVelocity_0 -1.4365656633447437e-06 -9.703191260558723e-08 0.28920804451949145
+  hidden rotation_1 0 -1 0 4.703299739188541
+  hidden linearVelocity_1 -0.023628299508169633 -0.04685620915462701 -1.2641013701225337e-08
+  hidden angularVelocity_1 2.3120235710809296 -1.1648224086394172 0.29456652767862523
+  hidden rotation_2 0 -1 0 0.9649454740820614
+  hidden linearVelocity_2 -0.030399089209082082 -0.060288068022281455 1.3402129883032866e-08
+  hidden angularVelocity_2 3.0457877695079074 -1.5359673428624487 0.2973242374903659
+  translation 0.18558634809600258 0.09376009871674781 -6.778161952867429e-05
+  rotation 0.000605199985861947 7.411017452442987e-05 -0.9999998141203124 2.032181379469458
+  controller "swarm_controller"
+  turretSlot [
+    GPS {
+    }
+  ]
+}
+E-puck {
+  hidden position_0_0 4823.237445172964
+  hidden position_0_1 5286.348564163885
+  hidden linearVelocity_0 0.09224424906905655 0.06003566109393357 5.760567925289571e-06
+  hidden angularVelocity_0 -0.003507885681591512 0.00301432067178158 0.049630919367096446
+  hidden rotation_1 0 -1 0 2.2488707409585977
+  hidden linearVelocity_1 0.0912033258026622 0.05935216354074123 -1.740319830457777e-07
+  hidden angularVelocity_1 -2.9645169627512873 4.555265255271913 0.04234828252354246
+  hidden rotation_2 0 -0.9999999999999999 0 4.0934644813264285
+  hidden linearVelocity_2 0.09333180840070054 0.06076505200312117 1.6184402280740076e-07
+  hidden angularVelocity_2 -3.04041472061883 4.671661940725174 0.04301664296249863
+  translation 0.02696501054691404 -0.8243052629538592 -6.58041310214446e-05
+  rotation -0.0011430326123049552 0.0009054655237440356 0.9999989368037511 0.5790859088343243
+  name "e-puck(1)"
+  controller "swarm_controller"
+  turretSlot [
+    GPS {
+    }
+  ]
+}
+E-puck {
+  hidden position_0_0 5412.2119940629045
+  hidden position_0_1 5361.386065025913
+  hidden linearVelocity_0 -6.745000552162614e-09 -1.3219381666355428e-08 1.1267249628114466e-08
+  hidden angularVelocity_0 -7.537932908678133e-07 -6.003572061832161e-08 -1.0281459650141077e-08
+  hidden rotation_1 0 -1 0 3.89374072589902
+  hidden linearVelocity_1 -7.041043480008655e-09 -9.714743785726273e-09 1.2561737694141986e-08
+  hidden angularVelocity_1 6.27999782729584 0.0002381309564010065 0.003974156696438537
+  hidden rotation_2 0 -1 0 4.454187305453839
+  hidden linearVelocity_2 -7.050456822720728e-09 -9.189471880755288e-09 9.496634818753458e-09
+  hidden angularVelocity_2 2.7499985367279476 0.0001044188521374787 0.0017402795120990597
+  translation -0.4516345742041269 0.13895532006566752 -3.4639625419437964e-05
+  rotation 0.0021374128471259583 0.0027703445816064953 0.9999938783098725 -1.570766040157145
+  name "e-puck(3)"
+  controller "swarm_controller"
+  turretSlot [
+    GPS {
+    }
+  ]
+}
