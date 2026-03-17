@@ -171,6 +171,6 @@ MiniSwarmInspect/
 
 ---
 
-## Author
-
-Built as a personal research preparation project exploring swarm robotics concepts prior to graduate research.
+## Future Work:
+- Integrate lightweight ML models for local anomaly detection on sensor data
+- Explore probabilistic decision-making under uncertainty
